@@ -12,5 +12,6 @@ Empieza X, y gana quien ponga tres fichas en línea.
 
 - `index.html`: estructura de la página
 - `estilos.css`: colores y diseño
+- `fondo.svg`: figuras geométricas del fondo
 - `juego.js`: reglas e interacción
 - `AGENTS.md`: reglas para los asistentes de IA

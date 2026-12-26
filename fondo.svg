@@ -1,0 +1,22 @@
+<!-- Figuras decorativas del fondo. El centro del dibujo (700, 450) queda
+     en el centro de la pantalla, detrás del tablero. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <!-- Figuras que asoman por detrás del tablero; se ven también en el teléfono -->
+  <circle cx="865" cy="330" r="72" fill="#f3d58a"/>
+  <polygon points="490,690 545,560 650,712" fill="#b5d3da"/>
+  <rect x="812" y="600" width="92" height="92" fill="#ebbcb0" transform="rotate(18 858 646)"/>
+  <circle cx="540" cy="335" r="44" fill="none" stroke="#ebbcb0" stroke-width="14"/>
+
+  <!-- Figuras de las esquinas del teléfono -->
+  <polygon points="520,130 580,150 535,195" fill="#f3d58a"/>
+  <circle cx="862" cy="160" r="20" fill="#b5d3da"/>
+  <rect x="535" y="745" width="26" height="26" fill="#f3d58a" transform="rotate(30 548 758)"/>
+
+  <!-- Figuras laterales; solo se ven en pantallas anchas -->
+  <circle cx="290" cy="250" r="62" fill="#b5d3da"/>
+  <rect x="170" y="560" width="110" height="110" fill="#f3d58a" transform="rotate(-15 225 615)"/>
+  <polygon points="380,470 440,400 455,495" fill="#ebbcb0"/>
+  <polygon points="1050,190 1165,225 1080,310" fill="#ebbcb0"/>
+  <circle cx="1190" cy="590" r="60" fill="none" stroke="#b5d3da" stroke-width="18"/>
+  <rect x="985" y="455" width="54" height="54" fill="#b5d3da" transform="rotate(25 1012 482)"/>
+</svg>
