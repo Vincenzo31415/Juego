@@ -1,0 +1,64 @@
+/* Colores del juego, reunidos aquí para cambiarlos fácilmente */
+:root {
+  --fondo: #f4f1ea;
+  --texto: #22303c;
+  --casilla: #ffffff;
+  --color-x: #c2412d;
+  --color-o: #1f6f8b;
+  --ganadora: #ffe08a;
+}
+
+/* Centra el juego en la pantalla */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+/* Tablero de 3 x 3 que se adapta al ancho disponible */
+#tablero {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: min(86vw, 330px);
+  margin: 20px auto;
+}
+
+/* Cada casilla es un botón cuadrado */
+.casilla {
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: var(--casilla);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Color de cada ficha */
+.casilla.x { color: var(--color-x); }
+.casilla.o { color: var(--color-o); }
+
+/* Resalta las tres casillas de la línea ganadora */
+.casilla.ganadora { background: var(--ganadora); }
+
+/* Las casillas ocupadas no se pueden pulsar */
+.casilla:disabled { cursor: default; }
+
+/* Botón para reiniciar */
+#reiniciar {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--texto);
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}

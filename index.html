@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Ajusta la página al ancho del teléfono -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3 en raya</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main>
+    <h1>3 en raya</h1>
+    <!-- Turno actual o resultado; aria-live lo anuncia a lectores de pantalla -->
+    <p id="estado" aria-live="polite"></p>
+    <!-- juego.js crea aquí las 9 casillas -->
+    <div id="tablero"></div>
+    <button id="reiniciar" type="button">Nueva partida</button>
+  </main>
+  <script src="juego.js"></script>
+</body>
+</html>
